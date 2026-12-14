@@ -14,7 +14,7 @@
 
 ## Quick Start 🎮
 
-Download the latest version [v2.6.0](https://github.com/ArchPeople/flutter_project_template_arch/archive/refs/tags/v2.6.0.zip)
+Download the latest version [v2.6.1](https://github.com/ArchPeople/flutter_project_template_arch/archive/refs/tags/v2.6.1.zip)
 
 Or check other versions in [releases](https://github.com/ArchPeople/flutter_project_template_arch/releases).
 
