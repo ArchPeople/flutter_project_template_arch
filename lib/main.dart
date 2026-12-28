@@ -21,12 +21,12 @@ void main() async {
   await SystemChrome.setPreferredOrientations([DeviceOrientation.portraitUp]);
 
   /// Initialize Dependency Injection
-  Injection().initializeDependencyInjection();
+  await Injection().initializeDependencyInjection();
   await Hive.initFlutter();
+  await getIt<LocalStorage>().openBox();
 
   /// Initialize Dio
   getIt<ApiFetch>().initializeDio();
-  getIt<LocalStorage>().openBox();
 
   runApp(const MyApp());
 }
