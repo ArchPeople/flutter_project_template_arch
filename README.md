@@ -56,6 +56,7 @@ Essentials to ease your project setup. Here you can find:
 - ✅ Helpful utilities and extensions (see [general_helpers](lib/core/general_helpers) for example)
 - ✅ Structured atomic design pattern for widgets (see [widgets](lib/app/widgets) for example)
 - ✅ Everyone's favorite dark mode, is supported (see [system_mode_cubit](lib/app/global/system_mode/system_mode_cubit.dart) global cubit for usage)
+- ✅ Ready to serve claude [agents](.claude/agents/) with exceptional [skills](.claude/skills/)
 
 Check the [pubspec.yaml](pubspec.yaml) for packages versions.
 
